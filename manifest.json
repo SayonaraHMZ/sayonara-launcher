@@ -1,0 +1,16 @@
+{
+  "apps": [
+    {
+      "id": "rtx4k",
+      "featured": true,
+      "name": "RTX 4K",
+      "version": "3.1",
+      "exe": "RTX",
+      "url": "https://github.com/SayonaraHMZ/sayonara-launcher/releases/download/v3.1/RTX4K_Setup.exe",
+      "size": 128822357,
+      "desc": "برنامج كابشر كارد يدعم جميع انواع الجودات واب سكيل و  فريمات",
+      "howto": "",
+      "notes": []
+    }
+  ]
+}
