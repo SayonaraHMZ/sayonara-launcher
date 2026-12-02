@@ -11,7 +11,8 @@
       "desc": "برنامج كابشر كارد يدعم جميع انواع الجودات واب سكيل و  فريمات + ترجمة",
       "howto": "",
       "notes": [],
-      "image": "https://github.com/SayonaraHMZ/sayonara-launcher/releases/download/v3.1/rtx pic.png"
+      "image": "https://github.com/SayonaraHMZ/sayonara-launcher/releases/download/v3.1/rtx pic.png",
+      "kind": "program"
     }
   ]
 }
